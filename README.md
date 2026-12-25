@@ -59,6 +59,10 @@ Letting a model write SQL is useful but needs limits. A text check for words lik
 - The data is synthetic, so the results say nothing about a real market.
 - There is no user management. The server is meant to run locally, over stdio.
 
+## About this repository
+
+A small demo project on synthetic data, written with the help of an AI assistant. It contains no code or data from an employer or client.
+
 ## License
 
 MIT
